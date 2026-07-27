@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Scraper raw HTML cache (regenerable: delete + re-run scrape.py)
+_cache/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
